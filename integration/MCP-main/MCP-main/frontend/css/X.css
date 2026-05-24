@@ -1,0 +1,17 @@
+.switch-btn.active.tw { background: rgba(29, 161, 242, 0.2); color: var(--tw-color); box-shadow: 0 0 10px rgba(29,161,242,0.1); }
+#app-X .chat-window { background: #000; border-color: #333; }
+#app-X .window-title { color: var(--tw-color); }
+#app-X .window-header { border-bottom: 1px solid #333; }
+#app-X .tab-btn.active { background: var(--tw-color); color: white; }
+#app-X .pin-btn.active { color: var(--tw-color); transform: rotate(45deg); }
+#app-X .window-input button { background: var(--tw-color); color: white; }
+#app-X .pinned-section { border-color: var(--tw-color); }
+.feed-item.twitter { border-right: 3px solid var(--tw-color); background: rgba(0,0,0,0.3); }
+#app-X .chat-checkbox { accent-color: var(--tw-color); }
+.tweet-msg { background: #000; border: 1px solid #333; padding: 10px; border-radius: 10px; color: #e7e9ea; cursor: pointer; transition: 0.2s; margin-bottom: 5px; }
+.tweet-msg:hover { border-color: var(--tw-color); }
+.tweet-header { display: flex; gap: 8px; margin-bottom: 5px; }
+.tweet-avatar { width: 24px; height: 24px; background: var(--tw-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size:0.7rem; color:white; }
+.tweet-name { font-weight: bold; font-size: 0.85rem; color:#fff; }
+.tweet-content { font-size: 0.9rem; line-height: 1.4; white-space: pre-wrap; }
+.tweet-link { display: block; margin-top: 8px; font-size: 0.75rem; color: var(--tw-color); text-decoration: none; }

@@ -1,0 +1,85 @@
+/* --- פריסה ראשית --- */
+.gis-layout {
+    display: flex;
+    width: 100%;
+    height: calc(100vh - 80px); /* גובה מלא פחות כותרת */
+    overflow: hidden;
+    position: relative;
+    background: #000;
+}
+
+/* --- סרגל צד (ימין) --- */
+.gis-sidebar {
+    width: 320px;
+    min-width: 320px;
+    background: #1e272e;
+    border-left: 1px solid #444; /* קו הפרדה משמאל למפה */
+    display: flex;
+    flex-direction: column; /* סידור אנכי */
+    z-index: 20;
+    transition: margin-right 0.3s ease;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.3);
+}
+
+/* כשהסרגל סגור */
+.gis-sidebar.closed {
+    margin-right: -320px;
+}
+
+/* כותרת הסרגל */
+.sidebar-header {
+    padding: 15px;
+    background: rgba(0,0,0,0.2);
+    border-bottom: 1px solid #444;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-shrink: 0;
+}
+.sidebar-header h3 { margin: 0; font-size: 1rem; color: #fff; }
+.close-sidebar-btn { background: none; border: none; color: #aaa; cursor: pointer; font-size: 1.2rem; }
+
+/* תוכן מרכזי (נגלל) - תופס את כל המקום הפנוי */
+.sidebar-content {
+    padding: 15px;
+    overflow-y: auto;
+    flex: 1; 
+}
+
+/* --- תחתית הסרגל: חלונית האירוע --- */
+.sidebar-footer-ticket {
+    background: #2c3e50;
+    padding: 15px;
+    border-top: 4px solid #e74c3c; /* פס אדום למעלה */
+    flex-shrink: 0; /* לא מתכווץ */
+    box-shadow: 0 -5px 20px rgba(0,0,0,0.3);
+}
+
+.ticket-header { display: flex; justify-content: space-between; margin-bottom: 5px; }
+.ticket-id { font-weight: bold; color: #e74c3c; }
+.ticket-time { font-size: 0.8rem; color: #aaa; }
+.ticket-desc { color: #fff; margin-bottom: 10px; font-weight: 500; font-size: 0.95rem; }
+
+.ticket-actions { display: flex; gap: 10px; }
+.ticket-btn { flex: 1; padding: 6px; border: none; border-radius: 4px; cursor: pointer; font-size: 0.9rem; transition: 0.2s; }
+.ticket-btn.action { background: #3498db; color: white; }
+.ticket-btn.action:hover { background: #2980b9; }
+.ticket-btn.dismiss { background: transparent; border: 1px solid #555; color: #aaa; }
+.ticket-btn.dismiss:hover { border-color: #fff; color: #fff; }
+
+/* --- אזור המפה (שמאל) --- */
+.gis-map-area {
+    flex: 1; /* לוקח את כל שאר המקום */
+    position: relative;
+    background: #000;
+}
+.gis-map-area iframe { width: 100%; height: 100%; border: none; display: block; }
+
+/* אלמנטים כלליים */
+.city-selector-container { margin-bottom: 15px; }
+.city-selector-container label { display: block; color: #aaa; font-size: 0.85rem; margin-bottom: 5px; }
+.city-dropdown { width: 100%; background: #34495e; color: white; border: 1px solid #3498db; padding: 10px; border-radius: 4px; cursor: pointer; font-size: 1rem; }
+.divider { height: 1px; background: #444; margin: 15px 0; }
+.layer-toggle { display: flex; align-items: center; padding: 6px 0; cursor: pointer; color: #ccc; }
+.layer-toggle input { margin-left: 10px; }
+.team-status { padding: 10px; margin-bottom: 8px; border-radius: 6px; font-size: 0.9rem; background: rgba(255,255,255,0.05); display: flex; justify-content: space-between; border-right: 3px solid transparent; }
+.team-status.online { border-color: #2ecc71; }
+.team-status.busy { border-color: #f1c40f; }

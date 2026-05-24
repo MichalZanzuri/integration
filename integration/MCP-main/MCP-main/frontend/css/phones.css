@@ -1,0 +1,81 @@
+.phone-layout {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    height: calc(100vh - 180px);
+    align-items: flex-start;
+}
+
+.dialer-panel {
+    background: #2f3640;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    width: 300px;
+}
+
+.display-screen {
+    background: #1e272e;
+    color: #fff;
+    font-size: 1.5rem;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: monospace;
+    border: 1px solid #444;
+}
+
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.key {
+    background: rgba(255,255,255,0.1);
+    border: none;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    cursor: pointer;
+    aspect-ratio: 1;
+    transition: background 0.2s;
+}
+.key:hover { background: rgba(255,255,255,0.2); }
+
+.call-actions {
+    display: flex;
+    justify-content: space-between;
+}
+.call-btn {
+    flex: 1;
+    margin: 0 5px;
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+.call-btn.green { background: #2ecc71; }
+.call-btn.red { background: #e74c3c; }
+
+.call-log-panel {
+    flex: 1;
+    max-width: 400px;
+    background: rgba(0,0,0,0.2);
+    border-radius: 12px;
+    padding: 15px;
+    border: 1px solid #333;
+}
+
+.log-item {
+    padding: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    margin-bottom: 5px;
+}
+.log-item.missed .caller { color: #e74c3c; }
+.log-item .time { font-size: 0.8rem; color: #7f8c8d; }

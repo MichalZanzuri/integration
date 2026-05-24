@@ -1,0 +1,75 @@
+<div class="comms-wrapper">
+    
+    <div class="comms-header-section">
+        <h2>📡 חמ"ל תקשורת ושידורים (Live)</h2>
+        <div class="comms-status-line">
+            סטטוס: <span style="color:#2ecc71; font-weight:bold;">מחובר לרשת שידור</span>
+        </div>
+    </div>
+
+    <div class="comms-content-split">
+        
+        <div class="comms-sidebar-list">
+            
+            <button class="open-pinned-btn" onclick="window.commsLogic.openAllPinned()">
+                <span>⚡</span> פתח את כל הנעוצים
+            </button>
+
+            <div class="search-container" style="margin-bottom: 15px;">
+                <input type="text" id="commsSearchInput" 
+                       placeholder="חפש ערוץ / הדבק קישור..." 
+                       oninput="window.commsLogic.handleSearch(this.value)"
+                       autocomplete="off"
+                       style="width: 100%; padding: 10px; background: #333; border: 1px solid #555; border-radius: 4px; color: white; box-sizing: border-box;">
+            </div>
+
+            <h3 style="text-align: right; margin-bottom: 10px; border-bottom: 1px solid #444; padding-bottom: 5px;">מאגר ערוצים</h3>
+            
+            <div id="commsChannelsArea" style="flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 5px;">
+                <div style="text-align:center; color:#888; margin-top:20px;">טוען רשימת ערוצים...</div>
+            </div>
+
+            <div class="custom-add-box">
+                <div style="font-size:0.75rem; color:#aaa; margin-bottom:5px;">הוספה ידנית:</div>
+                <input type="text" id="customStreamName" placeholder="שם הערוץ">
+                <input type="text" id="customStreamUrl" placeholder="לינק (URL)">
+                <select id="customStreamType">
+                    <option value="video">וידאו</option>
+                    <option value="audio">אודיו</option>
+                </select>
+                <button class="add-btn-full" onclick="window.commsLogic.addCustomChannel()">+ הוסף</button>
+            </div>
+        </div>
+
+        <div class="comms-display-area">
+            
+            <div class="video-wall-section">
+                <div class="section-title">🖥️ קיר וידאו פעיל</div>
+                <div id="activeVideoContainer" class="video-grid">
+                    <div class="empty-placeholder">בחר ערוץ מהרשימה או לחץ על "פתח נעוצים"</div>
+                </div>
+            </div>
+            
+            <div class="audio-rack-section">
+                <div class="section-title">🔊 האזנה וניטור</div>
+                <div id="activeAudioContainer" class="audio-grid">
+                    <div class="empty-placeholder">ממתין לבחירה...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // פונקציה זו רצה מיד כשה-HTML נטען לתוך ה-DOM
+    (function() {
+        // מחכה שהלוגיקה ב-script.js תהיה מוכנה
+        setTimeout(() => {
+            if (window.commsLogic && window.commsLogic.init) {
+                window.commsLogic.init();
+            } else {
+                console.warn("Comms Logic not loaded yet");
+            }
+        }, 100);
+    })();
+</script>

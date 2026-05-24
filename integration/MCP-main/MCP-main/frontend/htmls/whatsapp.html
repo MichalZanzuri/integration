@@ -1,0 +1,24 @@
+<div class="sidebar">
+  <h3>WhatsApp</h3>
+
+  <div style="display:flex; gap:8px; margin-bottom:10px;">
+    <button class="btn-manage" onclick="waRefresh()">🔄 רענון</button>
+    <button class="btn-manage" onclick="waShowQr()">📱 QR</button>
+  </div>
+
+  <div id="waStatusBox" style="font-size:0.9rem; opacity:0.9; margin-bottom:10px;">
+    טוען סטטוס...
+  </div>
+
+  <div class="search-box">
+    <input type="text" id="waSearch" placeholder="חפש צ'אט/קבוצה..." oninput="waFilterChats()">
+    <button onclick="waFilterChats()">🔍</button>
+  </div>
+
+  <!-- ✅ גלילה לצ'אטים -->
+  <div id="waList" class="list" style="max-height:55vh; overflow-y:auto; padding-left:6px;"></div>
+</div>
+
+<div class="workspace" id="ws-whatsapp">
+  <div class="empty-state" id="empty-state-whatsapp">בחרי צ'אט כדי לראות הודעות</div>
+</div>

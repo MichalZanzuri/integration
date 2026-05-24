@@ -1,0 +1,351 @@
+:root {
+    /* --- Crystal Tech Palette (Light Theme) --- */
+    --bg-app: #eef2ff; 
+    
+    /* משטחי זכוכית */
+    --glass-surface: rgba(255, 255, 255, 0.65);
+    --glass-solid: rgba(255, 255, 255, 0.95);
+    --glass-border: rgba(255, 255, 255, 0.8);
+    --glass-blur: 20px;
+    
+    /* טקסט */
+    --text-primary: #1e293b;
+    --text-secondary: #64748b;
+    
+    /* צבעי דגש */
+    --accent-blue: #0ea5e9;
+    --accent-glow: rgba(14, 165, 233, 0.3);
+    
+    /* פלטפורמות */
+    --tg-color: #0088cc;
+    --tw-color: #1da1f2;
+    --we-color: #f59e0b;
+    --danger: #ef4444;
+    
+    --radius-main: 20px;
+    --shadow-glass: 0 10px 40px -10px rgba(0,0,0,0.1);
+}
+
+* { box-sizing: border-box; outline: none; }
+
+/* === תיקון מבנה ראשי (LAYOUT FIX) === */
+body {
+    font-family: 'Rubik', sans-serif;
+    margin: 0; padding: 0;
+    height: 100vh;
+    width: 100vw;
+    color: var(--text-primary);
+    overflow: hidden; /* מונע גלילה של כל העמוד */
+    display: flex;
+    flex-direction: column; /* מסדר הדר ותוכן אחד מתחת לשני */
+    background: radial-gradient(circle at 0% 0%, #e0f2fe, #eef2ff, #fdf4ff);
+}
+
+/* אלמנט זוהר ברקע */
+.background-glow {
+    position: absolute; top: -20%; left: -20%; width: 140%; height: 140%;
+    background: 
+        radial-gradient(circle at 50% 50%, rgba(255,255,255,0.4), transparent 70%),
+        radial-gradient(circle at 80% 20%, rgba(14, 165, 233, 0.1), transparent 50%);
+    z-index: -1; pointer-events: none;
+    animation: slowMove 20s infinite alternate;
+}
+@keyframes slowMove { from { transform: translate(0,0); } to { transform: translate(-20px, -20px); } }
+
+/* === HEADER (תיקון מיקום) === */
+header {
+    flex: 0 0 auto; /* גובה קבוע לפי התוכן, לא מתכווץ */
+    margin: 15px 20px 10px 20px; /* מרווחים */
+    padding: 0 25px;
+    height: 70px;
+    display: flex; justify-content: space-between; align-items: center;
+    
+    background: var(--glass-surface);
+    backdrop-filter: blur(var(--glass-blur));
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-main);
+    box-shadow: var(--shadow-glass);
+    z-index: 1000;
+}
+
+.brand {
+    font-weight: 800; font-size: 1.4rem; letter-spacing: -0.5px;
+    background: linear-gradient(135deg, #0ea5e9, #6366f1);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+
+.header-right { display: flex; align-items: center; gap: 15px; }
+
+.btn-control {
+    background: linear-gradient(135deg, #ff7675, #d63031);
+    color: white; border: none; padding: 8px 20px; border-radius: 50px;
+    font-weight: 700; cursor: pointer; box-shadow: 0 4px 15px rgba(214, 48, 49, 0.3);
+    transition: 0.2s;
+}
+.btn-control:hover { transform: scale(1.05); }
+
+.status-indicator { font-size: 0.85rem; color: var(--text-secondary); display: flex; align-items: center; gap: 6px; }
+.status-dot { width: 8px; height: 8px; border-radius: 50%; background: #ccc; }
+.status-dot.connected { background: #10b981; box-shadow: 0 0 8px #10b981; }
+
+.platform-switcher {
+    background: rgba(255,255,255,0.4); border: 1px solid var(--glass-border);
+    padding: 4px; border-radius: 50px; display: flex; gap: 4px;
+}
+
+.switch-btn {
+    padding: 8px 16px; border: none; background: transparent;
+    color: var(--text-secondary); border-radius: 40px; font-weight: 600; font-size: 0.9rem;
+    cursor: pointer; transition: 0.3s;
+}
+.switch-btn:hover { background: rgba(255,255,255,0.6); color: var(--accent-blue); }
+.switch-btn.active { background: white; color: var(--text-primary); box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+
+/* טיקר */
+.ticker-container {
+    flex: 1; margin: 0 15px; height: 36px;
+    background: rgba(255,255,255,0.3); border: 1px solid var(--glass-border);
+    border-radius: 12px; display: flex; align-items: center; overflow: hidden; position: relative;
+}
+.ticker-text {
+    position: absolute; white-space: nowrap; animation: marquee 50s linear infinite;
+    font-weight: 500; font-size: 0.9rem; color: var(--text-primary);
+}
+@keyframes marquee { 0% { transform: translateX(100%); } 100% { transform: translateX(-100%); } }
+
+/* === מבנה ראשי (MAIN & WORKSPACE FIX) === */
+main { 
+    display: flex; 
+    flex: 1 1 auto; /* תופס את כל המקום הפנוי מתחת להדר */
+    position: relative; 
+    overflow: hidden; 
+    height: auto; /* ביטול גובה קבוע */
+    min-height: 0; /* קריטי ל-flexbox */
+    padding-bottom: 10px;
+}
+
+.app-view {
+    display: none; 
+    width: 100%; 
+    height: 100%; 
+    flex-direction: row; 
+}
+.app-view.active { display: flex; animation: fadeIn 0.4s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+/* === סרגל צד (Sidebar) === */
+.sidebar {
+    width: 320px; 
+    margin: 0 15px 15px 15px; /* מרווחים */
+    padding: 20px;
+    display: flex; flex-direction: column; gap: 15px; flex-shrink: 0;
+    background: var(--glass-surface); backdrop-filter: blur(var(--glass-blur));
+    border: 1px solid var(--glass-border); border-radius: var(--radius-main);
+    box-shadow: var(--shadow-glass);
+    height: calc(100% - 15px); /* גובה מלא פחות המרווח התחתון */
+}
+
+.sidebar-tabs { display: flex; gap: 10px; }
+.sidebar-tabs .tab-btn {
+    background: rgba(255,255,255,0.4); border: 1px solid transparent; padding: 8px; flex: 1;
+    border-radius: 8px; font-weight: 600; color: var(--text-secondary); cursor: pointer;
+}
+.sidebar-tabs .tab-btn.active { background: white; color: var(--accent-blue); border-color:white; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+
+.search-box { position: relative; display: flex; gap: 5px; }
+.search-box input {
+    flex: 1; padding: 10px 15px; border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.6); background: rgba(255,255,255,0.5);
+    color: var(--text-primary);
+}
+.search-box input:focus { background: white; border-color: var(--accent-blue); }
+.search-box button { background: none; border: none; cursor: pointer; font-size: 1.1rem; }
+
+.list-container { flex: 1; overflow-y: auto; }
+.list-item {
+    background: rgba(255,255,255,0.4); margin-bottom: 6px; padding: 10px; border-radius: 12px;
+    display: flex; align-items: center; gap: 10px; cursor: pointer; transition: 0.2s; border: 1px solid transparent;
+}
+.list-item:hover { background: white; transform: translateY(-2px); box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+.item-name { font-weight: 600; font-size: 0.95rem; }
+
+/* === אזור עבודה (Workspace Scroller) === */
+.workspace, [id^="ws-"] {
+    flex: 1; 
+    /* הגדרות גלילה אופקית */
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap; /* מונע שבירת שורות - הכל בשורה אחת */
+    overflow-x: auto; /* גלילה הצידה */
+    overflow-y: hidden; /* אין גלילה למטה של כל האזור */
+    
+    align-items: stretch; /* מותח את החלונות לגובה */
+    gap: 20px;
+    padding: 0 15px 15px 0; /* מרווחים פנימיים */
+    height: 100%;
+}
+
+.empty-state { margin: auto; text-align: center; opacity: 0.6; color: var(--text-primary); width: 100%; }
+
+/* חלונות - גובה דינמי */
+.chat-window {
+    width: 380px; 
+    min-width: 380px; /* קריטי - מונע כיווץ */
+    height: 100%; /* תופס את הגובה של ההורה */
+    max-height: 100%;
+    flex-shrink: 0; /* קריטי - לא נותן לחלון להתכווץ */
+    
+    display: flex; flex-direction: column; position: relative; overflow: hidden;
+    background: var(--glass-solid); backdrop-filter: blur(30px);
+    border: 1px solid white; border-radius: var(--radius-main);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+}
+
+.window-header {
+    flex: 0 0 auto;
+    padding: 15px 20px; background: rgba(255,255,255,0.5);
+    border-bottom: 1px solid rgba(0,0,0,0.05); display: flex; justify-content: space-between; align-items: center;
+    font-weight: 700;
+}
+
+.window-messages { 
+    flex: 1 1 auto; /* גדל לתפוס מקום */
+    overflow-y: auto; /* גלילה פנימית של הודעות */
+    padding: 15px; 
+    display: flex; flex-direction: column; gap: 10px; 
+    height: 0; /* טריק ל-Flexbox scroll */
+    min-height: 0;
+}
+
+.msg {
+    background: white; padding: 10px 15px; border-radius: 12px; border-bottom-right-radius: 2px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.03); font-size: 0.9rem; line-height: 1.4;
+}
+.window-input { 
+    flex: 0 0 auto;
+    padding: 10px; background: rgba(255,255,255,0.5); display: flex; gap: 10px; 
+}
+.window-input input { flex:1; padding: 8px 15px; border-radius: 20px; border: 1px solid #ddd; }
+.window-input button { border: none; background: var(--accent-blue); color: white; border-radius: 50%; width: 35px; height: 35px; cursor: pointer; }
+
+/* עיצוב גלילה */
+::-webkit-scrollbar { width: 6px; height: 8px; }
+::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.2); border-radius: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* === MODALS & FORMS === */
+.modal-overlay {
+    display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(255, 255, 255, 0.6); backdrop-filter: blur(10px); z-index: 9999;
+}
+
+.modal {
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+    width: 400px; background: white; padding: 30px;
+    border-radius: 24px; border: 1px solid rgba(255,255,255,0.8);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.15);
+    display: flex; flex-direction: column; gap: 15px;
+    animation: popInModal 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+@keyframes popInModal { from { transform: translate(-50%, -50%) scale(0.9); opacity: 0; } to { transform: translate(-50%, -50%) scale(1); opacity: 1; } }
+
+.modal h3 { margin-top: 0; margin-bottom: 15px; color: var(--accent-blue); text-align: center; }
+
+.modal input[type="text"], .modal input[type="date"] {
+    width: 100%; padding: 12px 15px; border-radius: 12px;
+    border: 1px solid #e2e8f0; background: #f8fafc; color: var(--text-primary);
+    font-family: 'Rubik', sans-serif; font-size: 0.95rem; transition: 0.2s;
+}
+.modal input:focus { background: white; border-color: var(--accent-blue); box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1); }
+
+.modal-btns { display: flex; justify-content: space-between; gap: 10px; margin-top: 10px; }
+.modal button { flex: 1; padding: 10px; border-radius: 10px; border: none; font-weight: 600; cursor: pointer; transition: 0.2s; }
+.modal .btn-confirm { background: var(--accent-blue); color: white; box-shadow: 0 4px 10px rgba(14, 165, 233, 0.3); }
+.modal .btn-confirm:hover { background: #0284c7; }
+.modal .btn-cancel { background: #f1f5f9; color: var(--text-secondary); }
+.modal .btn-cancel:hover { background: #e2e8f0; }
+
+/* --- שונות: כפתורי מחיקה ופלוס --- */
+.input-group { display: flex; gap: 8px; align-items: center; width: 100%; }
+.input-group input { flex: 1; }
+.input-group .btn-confirm { 
+    flex: 0 0 50px !important; width: 50px !important; height: 44px; padding: 0 !important;
+    display: flex; align-items: center; justify-content: center; font-size: 1.5rem; line-height: 1;
+}
+
+.settings-list {
+    max-height: 300px; overflow-y: auto; margin-top: 15px; padding: 5px;
+    border: 1px solid #e2e8f0; border-radius: 12px; background: #f8fafc;
+}
+
+.setting-item {
+    display: flex; justify-content: space-between; align-items: center;
+    background: white; padding: 10px 15px; border-radius: 10px; margin-bottom: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.03); border: 1px solid transparent; transition: 0.2s;
+}
+.setting-item:hover { border-color: var(--accent-blue); transform: translateX(-2px); }
+.setting-item span { font-weight: 600; color: var(--text-primary); }
+
+.btn-delete-channel {
+    width: 30px !important; height: 30px !important; flex: 0 0 30px !important;
+    border-radius: 8px !important; background: rgba(239, 68, 68, 0.1) !important;
+    color: #ef4444 !important; border: none !important; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: bold; font-size: 0.9rem; padding: 0 !important; transition: all 0.2s;
+}
+.btn-delete-channel:hover { background: #ef4444 !important; color: white !important; transform: scale(1.1); }
+
+/* --- מרכז בקרה (CONTROL CENTER) --- */
+.control-center-window {
+    width: 550px !important;
+    min-width: 550px !important;
+    border: 2px solid rgba(239, 68, 68, 0.1) !important;
+    background: rgba(255, 255, 255, 0.95) !important;
+}
+.control-center-window .window-header {
+    background: linear-gradient(90deg, #fff1f2, white);
+    color: #be123c;
+}
+
+.stats-bar {
+    display: flex; gap: 15px; margin-bottom: 20px;
+    padding: 10px; background: #f8fafc; border-radius: 12px;
+}
+.stat-item {
+    flex: 1; background: white; padding: 15px; border-radius: 12px;
+    text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+}
+.stat-value { font-size: 1.8rem; font-weight: 800; color: var(--accent-blue); line-height: 1; }
+.stat-label { font-size: 0.85rem; color: var(--text-secondary); margin-top: 5px; }
+
+.event-card {
+    background: #fff1f2; border-right: 4px solid #f43f5e;
+    padding: 15px; border-radius: 12px; margin-bottom: 12px;
+    cursor: pointer; transition: 0.2s; box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+.event-card:hover { transform: translateX(-5px); box-shadow: 0 5px 15px rgba(244, 63, 94, 0.15); }
+.event-keyword { font-size: 1.1rem; font-weight: 700; color: #9f1239; margin-bottom: 5px; }
+.event-sources { display: flex; gap: 5px; flex-wrap: wrap; margin-bottom: 8px; }
+.source-tag {
+    background: white; padding: 3px 8px; border-radius: 20px;
+    font-size: 0.75rem; color: #881337; border: 1px solid rgba(136, 19, 55, 0.1);
+}
+.event-sample { font-size: 0.9rem; color: #be123c; font-style: italic; opacity: 0.8; }
+
+.feed-item { padding: 12px; border-bottom: 1px solid #f1f5f9; transition: 0.2s; }
+.feed-item:hover { background: #f8fafc; }
+.feed-header { display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 5px; color: var(--text-secondary); }
+.feed-source-label { font-weight: 600; color: var(--text-primary); display: flex; align-items: center; gap: 5px; }
+.feed-text { font-size: 0.95rem; line-height: 1.4; color: var(--text-primary); }
+
+.control-center-window h4 {
+    margin: 15px 0 10px 0; font-size: 1rem; color: var(--text-secondary);
+    border-bottom: 1px solid #f1f5f9; padding-bottom: 5px;
+}
+
+/* Resizers */
+.resizer-r, .resizer-l, .resizer-b, .resizer-corner { position: absolute; z-index: 10; opacity: 0; }
+.resizer-r { top:0; bottom:0; right:0; width:6px; cursor:col-resize; }
+.resizer-l { top:0; bottom:0; left:0; width:6px; cursor:col-resize; }
+.resizer-b { left:0; right:0; bottom:0; height:6px; cursor:row-resize; }
+.resizer-corner { right:0; bottom:0; width:12px; height:12px; cursor:se-resize; opacity: 1; background: linear-gradient(135deg, transparent 50%, rgba(0,0,0,0.2) 50%); }

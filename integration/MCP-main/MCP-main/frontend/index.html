@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intelligence Fusion OS</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/telegram.css">
+    <link rel="stylesheet" href="css/X.css">
+    <link rel="stylesheet" href="css/whatsapp.css">
+    <link rel="stylesheet" href="css/weather.css">
+    <link rel="stylesheet" href="css/traffic.css">
+    <link rel="stylesheet" href="css/CCTV.css">
+    <link rel="stylesheet" href="css/sensors.css">
+    <link rel="stylesheet" href="css/GIS.css">
+    <link rel="stylesheet" href="css/comms.css">
+    <link rel="stylesheet" href="css/phones.css">
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="header-right">
+            <button onclick="openControlCenter()" id="btnControlCenter" class="btn-control">
+                🚨 מרכז בקרה
+            </button>
+            <div class="status-indicator">
+                <span id="statusDot" class="status-dot"></span>
+                <span id="statusText">מתחבר...</span>
+            </div>
+        </div>
+
+        <div class="platform-switcher">
+            <button class="switch-btn" onclick="switchPlatform('dashboard')">🛡️ Dashboard</button>
+            <button class="switch-btn active active-tg" onclick="switchPlatform('telegram')">✈️ Telegram</button>
+            <button class="switch-btn" onclick="switchPlatform('X')">𝕏 X (Twitter)</button>
+            <button class="switch-btn" onclick="switchPlatform('whatsapp')">WhatsApp</button>
+            <button class="switch-btn" onclick="switchPlatform('weather')">☀️ Weather</button>
+            <button class="switch-btn" onclick="switchPlatform('traffic')">🚦 Waze&Maps</button>
+            <button class="switch-btn" onclick="switchPlatform('CCTV')">📷 CCTV</button>
+            <button class="switch-btn" onclick="switchPlatform('sensors')">💧 Sensors</button>
+            <button class="switch-btn" onclick="switchPlatform('GIS')">🗺️ GIS</button>
+            <button class="switch-btn" onclick="switchPlatform('comms')">📡 קשר</button>
+            <button class="switch-btn" onclick="switchPlatform('phones')">📞 טלפון</button>
+        </div>
+
+        <div class="ticker-container">
+            <div class="ticker-text" id="newsTickerText">טוען עדכונים אחרונים...</div>
+        </div>
+
+        <div class="brand">Intelligence OS</div>
+    </header>
+
+    <div id="app-dashboard" class="app-view"></div>
+    <div id="app-telegram" class="app-view active tg-theme"></div>
+    <div id="app-X" class="app-view tw-theme"></div>
+
+    <!-- ✅ חשוב: זה היה חסר אצלך -->
+    <div id="app-whatsapp" class="app-view"></div>
+
+    <div id="app-weather" class="app-view we-theme"></div>
+    <div id="app-traffic" class="app-view"></div>
+    <div id="app-CCTV" class="app-view"></div>
+    <div id="app-sensors" class="app-view"></div>
+    <div id="app-GIS" class="app-view"></div>
+    <div id="app-comms" class="app-view"></div>
+    <div id="app-phones" class="app-view"></div>
+
+    <div class="modal-overlay" id="exportOverlay">
+        <div class="modal">
+            <h3 style="margin-top:0; color:var(--tg-color)">ייצוא נתונים</h3>
+            <label>מתאריך:</label><input type="date" id="exportDateFrom">
+            <label>עד תאריך:</label><input type="date" id="exportDateTo">
+            <div class="modal-btns">
+                <button class="btn-cancel"
+                    onclick="document.getElementById('exportOverlay').style.display='none'">ביטול</button>
+                <button class="btn-confirm" onclick="confirmExport()">בצע ייצוא</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="settingsOverlay">
+        <div class="modal" style="width: 400px; height: 500px; display:flex; flex-direction:column;">
+            <h3 style="margin-top:0; color:#00d9ff">ניהול ערוצי ניטור</h3>
+            <div style="margin-bottom:15px; position: relative;">
+                <div class="input-group">
+                    <input type="text" id="newChannelInput" placeholder="הוסף ערוץ (למשל @ynet)...">
+                    <button class="btn-confirm" style="width:auto; padding:0 15px;"
+                        onclick="addNewChannelLocal()">+</button>
+                </div>
+            </div>
+            <div class="settings-list" id="channelsSettingsList" style="flex:1;"></div>
+            <div class="modal-btns" style="margin-top: auto;">
+                <button class="btn-cancel" onclick="saveAndCloseSettings()">שמור וסגור</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <script src="js/core.js"></script>
+    <script src="js/telegram.js"></script>
+    <script src="js/X.js"></script>
+    <script src="js/whatsapp.js"></script>
+    <script src="js/weather.js"></script>
+    <script src="js/traffic.js"></script>
+    <script src="js/GIS.js"></script>
+    <script src="js/comms.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+
+</html>

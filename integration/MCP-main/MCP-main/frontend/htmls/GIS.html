@@ -1,0 +1,66 @@
+<div class="screen-header">
+    <h2 id="gisTitle">🗺️ GIS ירושלים - תמונת מצב</h2>
+    <div class="view-toggles">
+        <button class="toggle-btn" onclick="window.gisLogic.toggleSidebar()">☰ תפריט</button>
+        <button class="toggle-btn" onclick="window.gisLogic.reloadMap()">🔄 רענן מפה</button>
+        <button class="toggle-btn active" onclick="window.gisLogic.openExternal()">מסך מלא</button>
+    </div>
+</div>
+
+<div class="gis-layout">
+    
+    <div class="gis-sidebar" id="gisSidebar">
+        
+        <div class="sidebar-header">
+            <h3>בקרת שטח</h3>
+            <button class="close-sidebar-btn" onclick="window.gisLogic.toggleSidebar()">✕</button>
+        </div>
+        
+        <div class="sidebar-content">
+            <div class="city-selector-container">
+                <label>בחר מרחב שיפוט:</label>
+                <select onchange="window.gisLogic.switchCity(this.value)" class="city-dropdown">
+                    <option value="jerusalem">ירושלים (מבצעי)</option>
+                    <option value="tlv">תל אביב - יפו</option>
+                    <option value="haifa">חיפה</option>
+                    <option value="national">ארצי (GovMap)</option>
+                </select>
+            </div>
+
+            <div class="divider"></div>
+
+            <div style="font-weight:bold; color:#3498db; margin-bottom:10px;">שכבות מידע</div>
+            <label class="layer-toggle"><input type="checkbox" checked> <span>🚨 אירועי מוקד</span></label>
+            <label class="layer-toggle"><input type="checkbox" checked> <span>🚓 כוחות בשטח</span></label>
+            
+            <div class="divider"></div>
+            
+            <div style="font-weight:bold; color:#f1c40f; margin-bottom:10px;">סטטוס כוחות</div>
+            <div id="gisTeamsArea">
+                <div class="team-status online"><span>צוות סיור 1</span><span style="font-size:0.8em">בתנועה</span></div>
+                <div class="team-status busy"><span>פיקוח 4</span><span style="font-size:0.8em">באירוע</span></div>
+            </div>
+        </div>
+
+        <div class="sidebar-footer-ticket" id="gisTicket">
+            <div class="ticket-header">
+                <span class="ticket-id">#9021</span>
+                <span class="ticket-time">לפני 4 דק'</span>
+            </div>
+            <div class="ticket-desc">דיווח: בור בכביש - דרך חברון</div>
+            <div class="ticket-actions">
+                <button class="ticket-btn action">שייך לצוות</button>
+                <button class="ticket-btn dismiss" onclick="document.getElementById('gisTicket').style.display='none'">סגור</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="gis-map-area">
+        <iframe 
+            id="gis-frame"
+            src="https://jergisng.jerusalem.muni.il/baseWab/?config=../gisviewerngsupport/api/InjectingConfig&locale=he" 
+            title="GIS Map"
+            allow="geolocation">
+        </iframe>
+    </div>
+</div>

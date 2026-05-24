@@ -1,0 +1,29 @@
+<div class="workspace" id="ws-X">
+    <div class="empty-state" id="empty-state-X">
+        <div style="font-size: 3rem; margin-bottom: 10px;">𝕏</div>
+        <h3>Twitter Workspace</h3>
+        <p>בחר נושא למעקב או הוסף חדש</p>
+    </div>
+</div>
+
+<div class="sidebar">
+    <div class="sidebar-tabs">
+        <button class="tab-btn active">מעקבים פעילים</button>
+    </div>
+    <div class="pinned-section" id="twPinnedSection" style="border-color:var(--tw-color)">
+        <div class="pinned-header">
+            <span>📌 מעקבים נעוצים</span>
+            <button class="btn-open-all" onclick="openAllPinned('X')">פתח הכל</button>
+        </div>
+        <div id="twPinnedList"></div>
+    </div>
+    <div class="search-box" style="position:relative">
+        <input type="text" id="twSearch" placeholder="הוסף נושא / משתמש..." oninput="handleTwitterAutocomplete(event)">
+        <button onclick="addTwitterWatch()" style="background:var(--tw-color); color:white; border:none; border-radius:4px;">+</button>
+        <div id="twSuggestions" class="suggestions-dropdown"></div>
+    </div>
+    <div class="list-container" id="twList"></div>
+    <div class="bulk-actions">
+        <button class="btn-export" onclick="openExportModal()">📥 ייצא נתונים</button>
+    </div>
+</div>

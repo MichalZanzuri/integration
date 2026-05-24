@@ -1,0 +1,30 @@
+{
+  "ynetalerts": {
+    "name": "Ynet",
+    "active": true
+  },
+  "N12_news": {
+    "name": "N12",
+    "active": true
+  },
+  "amitsegal": {
+    "name": "עמית סגל",
+    "active": true
+  },
+  "abuhasan": {
+    "name": "אבו עלי",
+    "active": true
+  },
+  "qnewsil": {
+    "name": "חדשות ישראל",
+    "active": true
+  },
+  "idfonline": {
+    "name": "צה״ל",
+    "active": true
+  },
+  "פיקוד העורף": {
+    "name": "פיקוד העורף",
+    "active": true
+  }
+}

@@ -1,0 +1,26 @@
+/* frontend/css/whatsapp.css */
+
+/* Sidebar list scrolling */
+#waList::-webkit-scrollbar {
+  width: 8px;
+}
+#waList::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.15);
+  border-radius: 10px;
+}
+#waList::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Messages scrolling */
+#ws-whatsapp .window-messages {
+  overflow-y: auto;
+  max-height: 55vh;
+}
+
+/* Small hint banner (optional) */
+.wa-hint {
+  font-size: 0.8rem;
+  opacity: 0.8;
+  margin-top: 6px;
+}

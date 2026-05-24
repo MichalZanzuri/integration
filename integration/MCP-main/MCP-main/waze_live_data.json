@@ -1,0 +1,1283 @@
+[
+  {
+    "type": "ROAD_CLOSED",
+    "location": "לאונרדו דה וינצ'י",
+    "desc": "",
+    "uuid": "c6b3f3e8-96d4-4934-8235-cc85d2e2f5b5",
+    "time": 1762329601000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אחד העם",
+    "desc": "",
+    "uuid": "f84de0bf-cc97-4ee4-b5b7-660d3d194fa3",
+    "time": 1763834402000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "התע\"ש",
+    "desc": "",
+    "uuid": "bb1db2a6-78ed-4ffe-848b-7ffe35ec4c9d",
+    "time": 1747818036000
+  },
+  {
+    "type": "JAM",
+    "location": "תחנת דלק \"פז\"",
+    "desc": "",
+    "uuid": "d0e8795c-7041-4c83-a880-a698b1f35239",
+    "time": 1765750995000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "לסקוב חיים",
+    "desc": "",
+    "uuid": "f329006c-fc92-47b7-b543-11e7c91e0676",
+    "time": 1740993106000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "קדם",
+    "desc": "",
+    "uuid": "9f9f5b68-30b0-4877-916a-613b1690cf4f",
+    "time": 1754807518000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "התע\"ש",
+    "desc": "",
+    "uuid": "6c5be604-e4aa-4580-abe1-6661d703606f",
+    "time": 1747818036000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "מרק ירבלום",
+    "desc": "",
+    "uuid": "beb68c3e-fe73-4947-80ee-14080a8e58b1",
+    "time": 1761836401000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "קדם",
+    "desc": "",
+    "uuid": "d61b9138-3c7b-4804-bf2e-41ce2fa71d5d",
+    "time": 1754807518000
+  },
+  {
+    "type": "HAZARD",
+    "location": "תחנת דלק \"פז\"",
+    "desc": "",
+    "uuid": "7835ee74-8d7b-4a59-8fff-b66e1807e093",
+    "time": 1765751015000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "התע\"ש",
+    "desc": "",
+    "uuid": "a53e7733-f802-48b6-b15a-e5845b60345c",
+    "time": 1747818036000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אחד העם",
+    "desc": "",
+    "uuid": "ebfe841a-1e7c-42e0-84fb-33b888779659",
+    "time": 1763830806000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "קדם",
+    "desc": "",
+    "uuid": "a895e378-0e43-42b6-aceb-0e8fe77d8727",
+    "time": 1754807519000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "מרק ירבלום",
+    "desc": "",
+    "uuid": "3c1d0a61-2e63-496d-ac74-b53c95947740",
+    "time": 1761836401000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "לסקוב חיים",
+    "desc": "",
+    "uuid": "5bc24ea9-f29a-43df-9cd4-793f5a503df6",
+    "time": 1740993106000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אצ\"ל",
+    "desc": "",
+    "uuid": "fe508f55-066b-46a5-bcbe-3d8b41206985",
+    "time": 1761478783000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "שריד",
+    "desc": "",
+    "uuid": "c4841963-cd7f-4fb9-8f77-ad64a1aa2230",
+    "time": 1761411602000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "4870",
+    "desc": "",
+    "uuid": "134efabb-bc22-4b79-93a9-bde0ea6d1d3a",
+    "time": 1753953560000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "מנהרת הסיטי",
+    "desc": "",
+    "uuid": "c3d8170f-150a-4bc7-9f29-80429a78341e",
+    "time": 1762578500000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "מנהרת הסיטי",
+    "desc": "",
+    "uuid": "66d5e45a-9db8-4501-8128-c7922b3cad37",
+    "time": 1762578845000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "התע\"ש",
+    "desc": "",
+    "uuid": "a87cd101-6d11-4a8b-8a9c-d6ae7f0042a3",
+    "time": 1747818036000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "מטלון",
+    "desc": "",
+    "uuid": "ab28f471-36f2-4527-a9ae-7611dca668fb",
+    "time": 1765377360000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "דוד תדהר",
+    "desc": "",
+    "uuid": "d8d09549-9577-4374-b536-86510cc808b5",
+    "time": 1763881136000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "התע\"ש",
+    "desc": "",
+    "uuid": "0d5d8497-ebe2-4640-bbb8-98a4b01f1eb5",
+    "time": 1747818036000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "לאונרדו דה וינצ'י",
+    "desc": "",
+    "uuid": "79f5ac1d-4875-4cd5-9d50-33d214d0efc8",
+    "time": 1742918405000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "התע\"ש",
+    "desc": "",
+    "uuid": "b71c1187-9b8e-4e35-a89d-882892437c74",
+    "time": 1747818035000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "קדם",
+    "desc": "",
+    "uuid": "f64ad427-8934-40f5-bc18-d1916c1322f8",
+    "time": 1754807518000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "יוני נתניהו",
+    "desc": "",
+    "uuid": "e614df0e-7774-4d53-a0ac-dc12488e61fe",
+    "time": 1762104790000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "4900",
+    "desc": "",
+    "uuid": "3d1c3a2f-27a8-468a-9f9f-782ce9fce047",
+    "time": 1762369205000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "4869",
+    "desc": "",
+    "uuid": "f0c5237b-b6da-4d80-8522-d8f683c4a2d3",
+    "time": 1754827887000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ריב\"ל",
+    "desc": "",
+    "uuid": "bc8bc95b-79cb-4d74-b3be-6d32cc8dc8ec",
+    "time": 1765699201000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הצפירה",
+    "desc": "",
+    "uuid": "e490cb5f-9978-44f5-8497-b15282ea95cd",
+    "time": 1765699201000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הצפירה",
+    "desc": "",
+    "uuid": "0b305e33-5df3-4899-bb72-ec91767c3b22",
+    "time": 1765699201000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "דוד תדהר",
+    "desc": "",
+    "uuid": "e270d215-d805-4fa7-83f8-cf5e416f8f71",
+    "time": 1763881137000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הנריטה סאלד",
+    "desc": "",
+    "uuid": "97a9314e-608a-4e21-a6c5-92f8f539ed3c",
+    "time": 1765735284000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הנריטה סאלד",
+    "desc": "",
+    "uuid": "0ed85706-ae78-4047-b64e-85191a947aa0",
+    "time": 1765735339000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הנריטה סאלד",
+    "desc": "",
+    "uuid": "d01563b7-497e-403c-8adc-1dbe5b31e4b8",
+    "time": 1765735339000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הנריטה סאלד",
+    "desc": "",
+    "uuid": "568c3fba-d4c4-49f1-b389-2b0e81f55193",
+    "time": 1765735393000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "4870",
+    "desc": "",
+    "uuid": "0331028d-696c-40c1-8000-ba2e8f0920f8",
+    "time": 1753953560000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "שלמה בן יוסף",
+    "desc": "",
+    "uuid": "29ba9f33-2413-4b8b-8714-3725a4fca2f3",
+    "time": 1750060808000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "יוני נתניהו",
+    "desc": "",
+    "uuid": "1bcab430-7582-4ed2-bb21-8c062fffe65a",
+    "time": 1762104790000
+  },
+  {
+    "type": "HAZARD",
+    "location": "קרית ספר",
+    "desc": "",
+    "uuid": "0a288ecd-e572-4c40-8bc5-97b94aa4ce76",
+    "time": 1765750349000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "החרוצים",
+    "desc": "",
+    "uuid": "9f15577a-975a-49bd-b170-2766aebf6ae0",
+    "time": 1765695601000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "לוינסקי",
+    "desc": "",
+    "uuid": "d276cf77-2465-42ad-baf4-c73d6c70c9f6",
+    "time": 1714658403000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "סוקולוב",
+    "desc": "",
+    "uuid": "10d1006a-4b7c-4055-b007-ffe7121de45b",
+    "time": 1713594629000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אלנבי",
+    "desc": "",
+    "uuid": "ac89f038-37bc-4c5f-b22b-d7776b27bcb7",
+    "time": 1722495600000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "סוקולוב",
+    "desc": "",
+    "uuid": "ab4ea2d4-a862-409a-a3a5-39e8261a145b",
+    "time": 1713627023000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ההגנה",
+    "desc": "",
+    "uuid": "6aedda5f-dd8b-4fa9-ad15-26109aa7906e",
+    "time": 1765699201000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "קרליבך",
+    "desc": "",
+    "uuid": "be963862-0255-4510-8366-dbe9554702ad",
+    "time": 1765094822000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אבן גבירול",
+    "desc": "",
+    "uuid": "0885ca92-66f4-4b26-8d86-8d91c0a31704",
+    "time": 1765703406000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אלנבי",
+    "desc": "",
+    "uuid": "39b87c30-f3fc-4dff-b869-5a4ea2b644d6",
+    "time": 1714658403000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ההגנה",
+    "desc": "",
+    "uuid": "2c7622e4-4604-4c3e-899f-eac0d7b85b0f",
+    "time": 1765699201000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אלנבי",
+    "desc": "",
+    "uuid": "947366f7-b35e-4d7c-90ef-70a17b854acb",
+    "time": 1714658403000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "סוקולוב",
+    "desc": "",
+    "uuid": "bf12d78b-ac56-448a-adf4-3a1aab112d54",
+    "time": 1713594629000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "העליה",
+    "desc": "",
+    "uuid": "8af49f28-c492-46b5-bfff-717bf234f1f9",
+    "time": 1758546545000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "קרליבך",
+    "desc": "",
+    "uuid": "f606f927-d089-40a6-aae6-d2de66f9bd53",
+    "time": 1764836090000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ראול ולנברג",
+    "desc": "",
+    "uuid": "98ff35e9-5ef5-44c4-83e1-9708f0d8b22f",
+    "time": 1765711002000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ל-לה גוורדיה (מנהרה)",
+    "desc": "",
+    "uuid": "5caee224-92be-4608-9fae-44ab66cb8e2e",
+    "time": 1765692001000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ההגנה",
+    "desc": "",
+    "uuid": "e0b7c6ea-4b2e-4c71-b7ba-ac03f69d9eb6",
+    "time": 1765699201000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "סוקולוב",
+    "desc": "",
+    "uuid": "6e7a1bcd-97c9-4cfc-a744-4ae11c7b7e87",
+    "time": 1733381333000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "בן יהודה",
+    "desc": "",
+    "uuid": "9ff8b4bc-57f6-4b55-ac04-a8351a00c096",
+    "time": 1765699201000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ההגנה",
+    "desc": "",
+    "uuid": "8d1038ed-cf2d-4a18-b631-93c684300d4f",
+    "time": 1765699201000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "יהודה הלוי",
+    "desc": "",
+    "uuid": "6be85cb0-16d1-4ab6-bd26-64dcf7233a0f",
+    "time": 1765692001000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "סוקולוב",
+    "desc": "",
+    "uuid": "ce400541-e805-4225-9e5a-3943cf63d99e",
+    "time": 1765717344000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "בן יהודה",
+    "desc": "",
+    "uuid": "88ae3e18-1c5e-49a7-b294-e0daa1d273d6",
+    "time": 1765712984000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אבן גבירול",
+    "desc": "",
+    "uuid": "f0287cb1-f65f-4cfd-86d9-57280f70616b",
+    "time": 1765703406000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ראול ולנברג",
+    "desc": "",
+    "uuid": "b470a6e6-d0b5-4328-80db-be5ce39c38f3",
+    "time": 1765711002000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "בן יהודה",
+    "desc": "",
+    "uuid": "24c3fb2e-0c76-4df5-b2b1-d438812d037b",
+    "time": 1765699201000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "יהודה הלוי",
+    "desc": "",
+    "uuid": "af6d9be7-f03a-4080-b3d3-fc006a29f74e",
+    "time": 1765692001000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "גולדה מאיר",
+    "desc": "",
+    "uuid": "b43975ac-6715-4a97-a726-8b057c0f5d8c",
+    "time": 1763725096000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ההגנה",
+    "desc": "",
+    "uuid": "452f3ac1-c19a-4615-b41b-9cb63df70b7a",
+    "time": 1765699201000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "בן יהודה",
+    "desc": "",
+    "uuid": "8f6f24a9-ff13-4c51-88d6-41f6f70727b3",
+    "time": 1765699201000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ראול ולנברג",
+    "desc": "",
+    "uuid": "688a1f13-297b-43de-8dd8-c118bd3b40e2",
+    "time": 1765711002000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אלנבי",
+    "desc": "",
+    "uuid": "c8ddd208-83d0-431f-be2a-c583fa91f8db",
+    "time": 1714658403000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ההגנה",
+    "desc": "",
+    "uuid": "45f09552-f05c-4f2e-8aab-8a2944653590",
+    "time": 1765699201000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ההגנה",
+    "desc": "",
+    "uuid": "84370950-4b87-4e9b-9ce4-023863f6e5ca",
+    "time": 1765699201000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הירדן",
+    "desc": "",
+    "uuid": "2e84eb13-b7b8-48e4-8789-14b036e71e15",
+    "time": 1765699201000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "לוי אשכול",
+    "desc": "",
+    "uuid": "8007bcb8-8861-47ce-9d41-7c21b7713911",
+    "time": 1765711515000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ז'בוטינסקי",
+    "desc": "",
+    "uuid": "3e6ea400-dcb5-4db3-b947-6cc5a245a4ed",
+    "time": 1765749829000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "סוקולוב",
+    "desc": "",
+    "uuid": "02745d84-cd76-4d60-bc94-64f32201a799",
+    "time": 1713594629000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ההגנה",
+    "desc": "",
+    "uuid": "36b7c22a-78ca-4896-b500-53288ee0da8a",
+    "time": 1765699201000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "סוקולוב",
+    "desc": "",
+    "uuid": "9bd81d9d-ce22-491c-983f-ea5b05d955f9",
+    "time": 1712557980000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "בן יהודה",
+    "desc": "",
+    "uuid": "840530d9-3558-4f57-9f14-c3e65d7b6d53",
+    "time": 1765712984000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אלנבי",
+    "desc": "",
+    "uuid": "62e5f1e7-fa2f-43ed-a123-d48750830d37",
+    "time": 1733038162000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "איינשטיין",
+    "desc": "",
+    "uuid": "fb1200ec-2955-4064-a76f-1b6fa56cca9e",
+    "time": 1765711391000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "קרליבך",
+    "desc": "",
+    "uuid": "e4307563-b585-467e-9500-afad021ce075",
+    "time": 1764833122000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "לוי אשכול",
+    "desc": "",
+    "uuid": "4e70b318-51ec-4b2e-b83c-fb280f5f0d71",
+    "time": 1765711515000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ז'בוטינסקי",
+    "desc": "",
+    "uuid": "9a11e348-d441-4560-b248-b0bb5dcbcc23",
+    "time": 1765750203000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ההגנה",
+    "desc": "",
+    "uuid": "e660655a-28af-49c0-a899-add4ca1a13c8",
+    "time": 1765699201000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ההגנה",
+    "desc": "",
+    "uuid": "69f07bad-946c-405f-8df9-37c640e41818",
+    "time": 1765699201000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הירדן",
+    "desc": "",
+    "uuid": "cb1ba72f-3330-4219-aa96-515ff6a2f1ea",
+    "time": 1765699201000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אבן גבירול",
+    "desc": "",
+    "uuid": "a5d83490-b8b6-40c9-9d24-fc675b37a2d6",
+    "time": 1765703508000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "איינשטיין",
+    "desc": "",
+    "uuid": "0dd8e82f-227e-44fc-b6a1-1267bcac93e7",
+    "time": 1765711391000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "סוקולוב",
+    "desc": "",
+    "uuid": "0b98b787-19be-451a-9ec2-3afd96f73799",
+    "time": 1733381333000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הרכבת",
+    "desc": "",
+    "uuid": "7a26f19b-8bbf-463f-9ab0-1c4818ae01d4",
+    "time": 1765692001000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ההגנה",
+    "desc": "",
+    "uuid": "d047d54d-4298-40ca-8633-734cecbe25b9",
+    "time": 1765699201000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "סוקולוב",
+    "desc": "",
+    "uuid": "b0ffdb0e-fac8-4b84-a491-390d05c64a55",
+    "time": 1765717345000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "לוי אשכול",
+    "desc": "",
+    "uuid": "7e3d863f-7985-40d4-a917-015d32eb36bc",
+    "time": 1765711515000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "סוקולוב",
+    "desc": "",
+    "uuid": "5850c4fd-718b-48d1-bc7f-ad4b35bb63f1",
+    "time": 1713627023000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "העליה",
+    "desc": "",
+    "uuid": "f96c7b97-ebeb-4e48-8fa1-a20582ecb0a7",
+    "time": 1714658403000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "העליה",
+    "desc": "",
+    "uuid": "7cf644f4-eba3-4bb3-86d4-ddd5c883d429",
+    "time": 1714658403000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אלנבי",
+    "desc": "",
+    "uuid": "3e4030b3-9dae-4cae-bc3e-b66622a71c18",
+    "time": 1714658403000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הרכבת",
+    "desc": "",
+    "uuid": "ec76fa6a-991c-4b2f-9757-54121e654476",
+    "time": 1765692001000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אלנבי",
+    "desc": "",
+    "uuid": "51b1dbf6-c126-4c9e-9f7a-a54baff744a4",
+    "time": 1714658403000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "בן גוריון",
+    "desc": "",
+    "uuid": "bc65b446-8449-409c-8155-280bdac69821",
+    "time": 1763971201000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אלנבי",
+    "desc": "",
+    "uuid": "8e60c7e9-eebf-441f-bb1c-928899bd6574",
+    "time": 1714658403000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "לוינסקי",
+    "desc": "",
+    "uuid": "a8b69d83-d680-4963-998c-eba6abc7bdec",
+    "time": 1714658403000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "העליה",
+    "desc": "",
+    "uuid": "c2f6e77e-accf-4d64-b8b8-0a0c1ad7b307",
+    "time": 1756712441000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "העליה",
+    "desc": "",
+    "uuid": "1a84414f-c493-449c-a362-e3c8fc7f8e3b",
+    "time": 1756712441000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אלנבי",
+    "desc": "",
+    "uuid": "30d8f114-cec1-418b-9125-c64515aaf9a8",
+    "time": 1722495600000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "העליה",
+    "desc": "",
+    "uuid": "ad557b9d-ad34-4a39-b477-8993b123c02c",
+    "time": 1758546545000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הרכבת",
+    "desc": "",
+    "uuid": "1bbdb182-822b-440e-8a09-93fbd587d4f8",
+    "time": 1765692001000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אלנבי",
+    "desc": "",
+    "uuid": "77099b74-8e1d-4f18-9a01-8429d2d14d39",
+    "time": 1714658403000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "חנקין",
+    "desc": "",
+    "uuid": "405d1e30-f4a2-45be-8371-449312fa633c",
+    "time": 1765749081000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "חנקין",
+    "desc": "",
+    "uuid": "f65a4035-8691-448b-8fc4-6230a12c6108",
+    "time": 1765750415000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הרכבת",
+    "desc": "",
+    "uuid": "4d572d1f-0598-4c4b-8de8-ed4b4eee1b5b",
+    "time": 1765692001000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אלנבי",
+    "desc": "",
+    "uuid": "dd45f45d-854f-4cdc-b1d1-c1017bae4d50",
+    "time": 1722495600000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הרכבת",
+    "desc": "",
+    "uuid": "5ad1243c-4b5e-42ee-bbba-9e64618f2f17",
+    "time": 1765692001000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "המלך ג'ורג'",
+    "desc": "",
+    "uuid": "2b1a5fc4-7f94-4ef9-8cbc-a69b5b84de1b",
+    "time": 1756130401000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הרכבת",
+    "desc": "",
+    "uuid": "5c0b3b80-be13-4006-b56e-b4868319f6e2",
+    "time": 1765692001000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אלנבי",
+    "desc": "",
+    "uuid": "4c425c37-1233-416f-a6af-345f4d47834e",
+    "time": 1751524277000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "בן יהודה",
+    "desc": "",
+    "uuid": "40a41435-dd11-4ffa-9f67-5df43e726603",
+    "time": 1763971201000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הרכבת",
+    "desc": "",
+    "uuid": "638a1136-df21-44f2-89f9-fc5d9006424a",
+    "time": 1765692001000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "סוקולוב",
+    "desc": "",
+    "uuid": "60c431dc-55a2-4086-8594-abe2a3afaa5e",
+    "time": 1713594629000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הרכבת",
+    "desc": "",
+    "uuid": "ab52e178-67c2-45bc-bac0-17ef87c1cb33",
+    "time": 1765692001000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "יהודה הלוי",
+    "desc": "",
+    "uuid": "27003f05-04de-4bd0-9937-70cfc037d4bf",
+    "time": 1765692001000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אלנבי",
+    "desc": "",
+    "uuid": "faf32e5a-b03d-47ba-b09b-893daa2c1f19",
+    "time": 1733038162000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ל- אלנבי (מנהרה)",
+    "desc": "",
+    "uuid": "3839d247-0c91-47f5-8b37-f86d76166f89",
+    "time": 1765692001000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אלנבי",
+    "desc": "",
+    "uuid": "fdf05a6a-b216-4582-8f4d-14c00adc5e8a",
+    "time": 1714658403000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "העליה",
+    "desc": "",
+    "uuid": "74230553-8cef-4ddb-813a-403d01e803fd",
+    "time": 1756018800000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "שוקן",
+    "desc": "",
+    "uuid": "aaee15b1-f9f6-4487-b142-b7142fc1e6a2",
+    "time": 1761476134000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "בן גוריון",
+    "desc": "",
+    "uuid": "ebe018a6-0785-4705-9a7f-81b7fdc3a6ba",
+    "time": 1763971201000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אלנבי",
+    "desc": "",
+    "uuid": "bc63d626-7004-4eb2-a658-51ae06aaa2dd",
+    "time": 1714658403000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ל-44 יפו, חולון, רמלה",
+    "desc": "",
+    "uuid": "c71f517c-33a0-4165-95fd-3609147223c3",
+    "time": 1765750759000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ל-4 אשדוד, באר שבע",
+    "desc": "",
+    "uuid": "2c1e7aee-5989-4658-a667-e7e7c9181d5f",
+    "time": 1765750825000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הרכבת",
+    "desc": "",
+    "uuid": "fd4922a9-2fdc-47ec-bc71-56b9bd839c22",
+    "time": 1765750838000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הרכבת",
+    "desc": "",
+    "uuid": "446aee52-71d6-4b06-9771-5b68ddbe538a",
+    "time": 1765750838000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הרכבת",
+    "desc": "",
+    "uuid": "1d83e9f1-b342-4ecc-9826-196d0ba4cf92",
+    "time": 1765750837000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הרכבת",
+    "desc": "",
+    "uuid": "ff593838-4ab6-4afc-a8ad-91f4c136f144",
+    "time": 1765750824000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הרכבת",
+    "desc": "",
+    "uuid": "955f6104-665f-4713-a33a-614b16c7d230",
+    "time": 1765750898000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ל-481 פתח תקווה, תל אביב",
+    "desc": "",
+    "uuid": "11ac66f6-90e2-4fd4-9288-9613388a5355",
+    "time": 1765750944000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הרכבת",
+    "desc": "",
+    "uuid": "5864fd62-49dd-43e5-ad6e-19a2a06aca4d",
+    "time": 1765692001000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אלנבי",
+    "desc": "",
+    "uuid": "288d4730-f15f-4cb8-b13e-cc1c7b00ca68",
+    "time": 1714658403000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הרכבת",
+    "desc": "",
+    "uuid": "26b67eab-610e-4fed-9601-ad2ff12e0368",
+    "time": 1765751110000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "דרך שלמה שמלצר",
+    "desc": "",
+    "uuid": "1f7c65cd-a636-4d0e-a0fd-963b8a1a3969",
+    "time": 1765749038000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "קרליבך",
+    "desc": "",
+    "uuid": "0ea69dbf-1af9-4f21-a645-243237e89df7",
+    "time": 1765522616000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "יגאל אלון",
+    "desc": "",
+    "uuid": "c980f75e-8e11-4b68-9fae-9b2e2db6d4f1",
+    "time": 1765749315000
+  },
+  {
+    "type": "HAZARD",
+    "location": "דרך בגין",
+    "desc": "",
+    "uuid": "99d0f1ef-b5e1-4848-8faa-5367d685409f",
+    "time": 1765750730000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "לוי אשכול",
+    "desc": "",
+    "uuid": "9f9f19c9-068d-4c6d-be50-e97dd4ff4c3f",
+    "time": 1765751522000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "לוי אשכול",
+    "desc": "",
+    "uuid": "849c7d0f-2af7-455f-bec2-480e52ad4f7c",
+    "time": 1765751932000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "לוי אשכול",
+    "desc": "",
+    "uuid": "b15e48a8-8067-4551-b97e-4f5529c50237",
+    "time": 1765751127000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "גשר יצחק מודעי",
+    "desc": "",
+    "uuid": "de44609f-82af-416a-adf7-5f3988ff2a77",
+    "time": 1765745823000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "גשר יצחק מודעי",
+    "desc": "",
+    "uuid": "e5a892bd-a81d-47da-a507-26b8e22a4e58",
+    "time": 1765745822000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "גשר יצחק מודעי",
+    "desc": "",
+    "uuid": "c8cc1a18-f8ed-4fe2-baa4-f42b2469302f",
+    "time": 1765745823000
+  },
+  {
+    "type": "HAZARD",
+    "location": "הירדן",
+    "desc": "",
+    "uuid": "5e108e96-36aa-41d6-8e3f-eee1279f3b42",
+    "time": 1765752088000
+  },
+  {
+    "type": "HAZARD",
+    "location": "דרך אם המושבות",
+    "desc": "",
+    "uuid": "7291218a-30aa-49c8-9a2c-361e3b95e105",
+    "time": 1765749638000
+  },
+  {
+    "type": "JAM",
+    "location": "ל-20 איילון דרום",
+    "desc": "",
+    "uuid": "9792424e-b4f2-4c29-9fee-7432400036b1",
+    "time": 1765751343000
+  },
+  {
+    "type": "HAZARD",
+    "location": "ל-שד' רוקח, מרכז הירידים",
+    "desc": "",
+    "uuid": "7267f9a9-5848-49a3-b288-e5b13f2f24a9",
+    "time": 1765751380000
+  },
+  {
+    "type": "POLICE",
+    "location": "אהרונוביץ'",
+    "desc": "",
+    "uuid": "1afcd4ee-cef9-46ae-acf5-b09a9547ffd3",
+    "time": 1765751643000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ראול ולנברג",
+    "desc": "",
+    "uuid": "d9115486-a7d0-46de-887f-b7f86596f796",
+    "time": 1765710802000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "דרך בגין",
+    "desc": "",
+    "uuid": "93ad2581-1aed-4bee-9d58-e05f1c8d6be1",
+    "time": 1765706401000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "דרך בגין",
+    "desc": "",
+    "uuid": "165194f7-a528-47da-8833-615e990f4b18",
+    "time": 1765706401000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "דרך בגין",
+    "desc": "",
+    "uuid": "783222df-55d2-42f5-ad49-a70ba436500a",
+    "time": 1765706401000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "שד' שאול המלך",
+    "desc": "",
+    "uuid": "58749916-0b90-4088-9e9b-0af7a5cba1eb",
+    "time": 1765706401000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "שד' שאול המלך",
+    "desc": "",
+    "uuid": "309b5645-f7a7-4b76-a59a-97a276c4210a",
+    "time": 1765706401000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "דרך בגין",
+    "desc": "",
+    "uuid": "8ab9c49f-ab7d-4d99-b75d-bc5c69266a57",
+    "time": 1765706401000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "דרך בגין",
+    "desc": "",
+    "uuid": "6511ed9e-8064-41e9-9fc1-cf6bd65784b6",
+    "time": 1765706401000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "דרך בגין",
+    "desc": "",
+    "uuid": "98124f48-d72f-4e21-b23c-d877dcc52a52",
+    "time": 1765706401000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "דרך בגין",
+    "desc": "",
+    "uuid": "edaa63c6-3f80-4974-8dfc-f7da43982a08",
+    "time": 1765706401000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "דרך בגין",
+    "desc": "",
+    "uuid": "249b0c0e-66c5-43fc-a339-3c028f6ad76b",
+    "time": 1765706401000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "שד' שאול המלך",
+    "desc": "",
+    "uuid": "69f354e2-3d7c-4706-afd0-0548acef6a38",
+    "time": 1765706401000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "דרך בגין",
+    "desc": "",
+    "uuid": "cb00fc9a-f66f-4362-83dc-9d2ffbaa639e",
+    "time": 1765706401000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "דרך בגין",
+    "desc": "",
+    "uuid": "cd47d594-c4c3-48e9-a1fe-fe44842af5fd",
+    "time": 1765706401000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "הרכבת",
+    "desc": "",
+    "uuid": "05d64d2e-ef09-4ef8-9703-33b1b14655b0",
+    "time": 1765692001000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אבן גבירול",
+    "desc": "",
+    "uuid": "a370665d-aab6-4081-bd60-03522ac32404",
+    "time": 1765703406000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "אבן גבירול",
+    "desc": "",
+    "uuid": "04c2b846-2268-4ccf-aca3-12fc79e39532",
+    "time": 1765703508000
+  },
+  {
+    "type": "ROAD_CLOSED",
+    "location": "ההגנה",
+    "desc": "",
+    "uuid": "0429baf7-83bd-4327-8d34-52dbe75a6538",
+    "time": 1765699201000
+  },
+  {
+    "type": "JAM",
+    "location": "20 איילון דרום",
+    "desc": "",
+    "uuid": "21d8698d-82dd-480d-9bc0-fc2cdafd229f",
+    "time": 1765751207000
+  },
+  {
+    "type": "JAM",
+    "location": "20 איילון דרום",
+    "desc": "",
+    "uuid": "f458071c-9f28-474a-bbe7-24151e3a0ef1",
+    "time": 1765751352000
+  },
+  {
+    "type": "JAM",
+    "location": "20 איילון דרום",
+    "desc": "",
+    "uuid": "7d48af6e-5c47-4aab-a03b-db923de6ee07",
+    "time": 1765751788000
+  },
+  {
+    "type": "JAM",
+    "location": "20 איילון דרום",
+    "desc": "",
+    "uuid": "7637be64-6982-43af-9f3e-172ffdb53dcc",
+    "time": 1765751503000
+  },
+  {
+    "type": "JAM",
+    "location": "20 איילון דרום",
+    "desc": "",
+    "uuid": "41bf436e-5d05-4136-8d93-805583f4390b",
+    "time": 1765751779000
+  },
+  {
+    "type": "HAZARD",
+    "location": "5 מזרח",
+    "desc": "",
+    "uuid": "ee82ff1a-0833-45e2-bd0f-dd2e7ef3fb38",
+    "time": 1765752108000
+  }
+]

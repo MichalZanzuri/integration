@@ -1,0 +1,84 @@
+/* --- עיצוב למסך מצלמות --- */
+
+.cctv-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); /* גריד רספונסיבי */
+    gap: 20px;
+    padding-bottom: 20px;
+}
+
+.camera-feed {
+    background: #000;
+    aspect-ratio: 16/9; /* יחס מסך רחב */
+    border-radius: 8px;
+    position: relative;
+    border: 1px solid #333;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.cam-label {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: rgba(231, 76, 60, 0.9); /* אדום */
+    color: white;
+    padding: 4px 8px;
+    font-size: 0.8rem;
+    border-radius: 4px;
+    font-weight: bold;
+    z-index: 2;
+}
+
+.cam-overlay {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+    background: radial-gradient(circle, rgba(20,20,20,1) 0%, rgba(0,0,0,1) 100%);
+}
+
+.connect-btn {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: white;
+    padding: 6px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    backdrop-filter: blur(4px);
+    transition: background 0.2s;
+}
+
+.connect-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.add-camera-card {
+    border: 2px dashed #444;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    min-height: 200px;
+    color: #666;
+    transition: all 0.3s;
+    background: rgba(0,0,0,0.2);
+}
+
+.add-camera-card:hover {
+    border-color: #888;
+    color: #888;
+    background: rgba(255,255,255,0.02);
+}
+
+.plus-icon {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}

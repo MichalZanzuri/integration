@@ -1,0 +1,30 @@
+<div class="workspace" id="ws-telegram">
+    <div class="empty-state" id="empty-state-telegram">
+        <div style="font-size: 3rem; margin-bottom: 10px;">✈️</div>
+        <h3>Telegram Workspace</h3>
+        <p>בחר צ'אט מהתפריט</p>
+    </div>
+</div>
+
+<div class="sidebar">
+    <div class="sidebar-tabs">
+        <button class="tab-btn active" onclick="setTgTab('private')">צ'אטים שלי</button>
+        <button class="tab-btn" onclick="setTgTab('public')">חיפוש ציבורי</button>
+    </div>
+    <div class="pinned-section" id="tgPinnedSection">
+        <div class="pinned-header">
+            <span>📌 נעוצים</span>
+            <button class="btn-open-all" onclick="openAllPinned('telegram')">פתח הכל</button>
+        </div>
+        <div id="tgPinnedList"></div>
+    </div>
+    <div class="search-box">
+        <input type="text" id="tgSearch" placeholder="חפש צ'אט..." onkeyup="handleTgSearch(event)">
+        <button onclick="performTgSearch()">🔍</button>
+    </div>
+    <div class="list-container" id="tgList"></div>
+    <div class="bulk-actions">
+        <button class="btn-export" onclick="openExportModal()">📥 ייצא מסומנים</button>
+        <button class="btn-manage" onclick="openSettingsModal()">⚙️ הגדרת ערוצים</button>
+    </div>
+</div>

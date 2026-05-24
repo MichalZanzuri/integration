@@ -1,0 +1,157 @@
+/* css/telegram.css - Crystal Glass Tech */
+
+/* --- כפתור תפריט עליון (כחול טלגרם זוהר) --- */
+.switch-btn.active.active-tg {
+    background: rgba(42, 171, 238, 0.15); /* רקע כחול שקוף */
+    color: var(--tg-color);
+    border: 1px solid rgba(42, 171, 238, 0.3);
+    box-shadow: 0 0 15px rgba(42, 171, 238, 0.25);
+    font-weight: 700;
+}
+
+/* --- כרטיסיות צ'אט (Sidebar) --- */
+#app-telegram .list-item {
+    transition: 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    border-left: 3px solid transparent;
+}
+
+#app-telegram .list-item:hover {
+    background: linear-gradient(90deg, rgba(255,255,255,0.6) 0%, rgba(255,255,255,0.2) 100%);
+    border-left-color: var(--tg-color);
+    transform: translateX(5px);
+    box-shadow: 5px 0 15px rgba(42, 171, 238, 0.1);
+}
+
+/* נעיצה פעילה */
+#app-telegram .pin-btn.active { 
+    color: var(--tg-color); 
+    transform: rotate(45deg);
+    filter: drop-shadow(0 0 5px rgba(42, 171, 238, 0.5));
+}
+
+/* --- טאבים בסרגל צד (שלי / ציבורי) --- */
+#app-telegram .tab-btn {
+    background: rgba(255,255,255,0.3);
+    color: var(--text-muted);
+    border: 1px solid transparent;
+    transition: 0.3s;
+}
+
+#app-telegram .tab-btn.active { 
+    background: white;
+    color: var(--tg-color); 
+    border-color: rgba(42, 171, 238, 0.2);
+    box-shadow: 0 4px 10px rgba(42, 171, 238, 0.15);
+}
+
+/* --- תיבת חיפוש --- */
+#tgSearch {
+    background: rgba(255,255,255,0.5);
+    border: 1px solid rgba(255,255,255,0.8);
+    transition: 0.3s;
+}
+#tgSearch:focus {
+    background: white;
+    border-color: var(--tg-color);
+    box-shadow: 0 0 15px rgba(42, 171, 238, 0.15);
+}
+
+/* --- חלון הצ'אט עצמו --- */
+#app-telegram .chat-window {
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    background: linear-gradient(135deg, rgba(255,255,255,0.8) 0%, rgba(240,249,255,0.8) 100%);
+}
+
+#app-telegram .window-header {
+    background: rgba(255,255,255,0.5);
+    border-bottom: 1px solid rgba(42, 171, 238, 0.1);
+}
+
+#app-telegram .window-title { 
+    color: var(--tg-color); 
+    text-shadow: 0 0 10px rgba(42, 171, 238, 0.1);
+}
+
+/* --- הודעות (בועות זכוכית) --- */
+.msg { 
+    max-width: 85%; 
+    padding: 10px 14px; 
+    border-radius: 16px; 
+    border-top-right-radius: 2px; /* צורה של בועת דיבור */
+    
+    /* עיצוב הזכוכית להודעה */
+    background: rgba(255, 255, 255, 0.7); 
+    border: 1px solid white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    backdrop-filter: blur(5px);
+    
+    margin-bottom: 8px; 
+    font-size: 0.95rem; 
+    line-height: 1.5; 
+    color: var(--text-dark);
+    position: relative;
+    animation: messagePop 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.msg-sender { 
+    font-size: 0.75rem; 
+    color: var(--tg-color); 
+    margin-bottom: 4px; 
+    font-weight: 700; 
+    letter-spacing: 0.5px;
+}
+
+.msg-time { 
+    font-size: 0.65rem; 
+    color: #94a3b8; 
+    text-align: left; 
+    margin-top: 4px; 
+}
+
+/* שדה שליחת הודעה */
+#app-telegram .window-input {
+    background: rgba(255,255,255,0.6);
+    border-top: 1px solid rgba(255,255,255,0.8);
+}
+
+#app-telegram .window-input button { 
+    background: linear-gradient(135deg, var(--tg-color), #0088cc); 
+    color: white; 
+    box-shadow: 0 4px 10px rgba(42, 171, 238, 0.3);
+    border-radius: 50%;
+    width: 40px; height: 40px;
+    display: flex; align-items: center; justify-content: center;
+    transition: 0.2s;
+}
+
+#app-telegram .window-input button:hover {
+    transform: scale(1.1) rotate(-10deg);
+    box-shadow: 0 6px 15px rgba(42, 171, 238, 0.5);
+}
+
+/* כפתורים למטה (ייצוא/הגדרות) */
+.btn-export, .btn-manage {
+    background: rgba(255,255,255,0.5);
+    border: 1px solid white;
+    color: var(--text-dark);
+    font-weight: 600;
+    transition: 0.2s;
+}
+.btn-export:hover, .btn-manage:hover {
+    background: white;
+    color: var(--tg-color);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* צ'קבוקס מותאם אישית */
+.chat-checkbox { 
+    width: 16px; height: 16px; 
+    accent-color: var(--tg-color); 
+    cursor: pointer; 
+    filter: drop-shadow(0 0 2px rgba(42, 171, 238, 0.4));
+}
+
+@keyframes messagePop {
+    from { opacity: 0; transform: translateY(10px) scale(0.95); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}

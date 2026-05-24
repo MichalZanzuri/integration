@@ -1,0 +1,324 @@
+/* ============================================================
+   🎨 COMMS CENTER - התאמת צבעים לעיצוב המערכת (Glass/Light)
+   ============================================================ */
+
+/* --- פריסה ראשית --- */
+.comms-wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: transparent; /* שקוף כדי לראות את הרקע הכללי */
+}
+
+/* --- כותרת --- */
+.comms-header-section {
+    width: 100%;
+    padding: 10px 20px;
+    
+    /* התאמה: במקום שחור -> זכוכית */
+    background: var(--glass-surface);
+    backdrop-filter: blur(var(--glass-blur));
+    border-bottom: 1px solid var(--glass-border);
+    
+    display: flex; flex-direction: column; gap: 5px; flex-shrink: 0;
+}
+
+/* התאמת צבע טקסט */
+.comms-header-section h2 { 
+    margin: 0; font-size: 1.2rem; 
+    color: var(--text-primary); /* במקום לבן -> כחול כהה */
+}
+.comms-status-line { 
+    font-size: 0.85rem; 
+    color: var(--text-secondary); /* במקום אפור -> אפור כחלחל */
+}
+
+.comms-content-split {
+    display: flex; flex-direction: row; flex: 1; overflow: hidden;
+}
+
+/* --- סרגל צד --- */
+.comms-sidebar-list {
+    width: 250px; 
+    min-width: 250px;
+    
+    /* התאמה: זכוכית בהירה */
+    background: var(--glass-surface);
+    backdrop-filter: blur(var(--glass-blur));
+    border-left: 1px solid var(--glass-border);
+    border-right: 1px solid var(--glass-border); /* הוספתי גבול ימני להפרדה */
+    
+    display: flex; flex-direction: column;
+    overflow-y: auto; padding: 15px;
+}
+
+.comms-sidebar-list h3 { 
+    margin-top: 5px; font-size: 0.9rem; 
+    color: var(--text-primary); /* טקסט כהה */
+    margin-bottom: 10px; text-align: center; 
+    border-bottom: 1px solid rgba(0,0,0,0.1); 
+    padding-bottom: 5px;
+}
+
+/* --- כפתור "פתח נעוצים" החדש --- */
+.open-pinned-btn {
+    width: 100%;
+    /* התאמה: גרדיאנט כתום שמשתלב יפה */
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    color: white;
+    border: none;
+    padding: 8px;
+    border-radius: 8px; /* קצת יותר עגול */
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 15px;
+    display: flex; align-items: center; justify-content: center; gap: 5px;
+    font-size: 0.85rem;
+    box-shadow: 0 4px 10px rgba(245, 158, 11, 0.2); /* צל עדין */
+}
+.open-pinned-btn:hover { transform: translateY(-1px); box-shadow: 0 6px 12px rgba(245, 158, 11, 0.3); }
+.open-pinned-btn:active { transform: translateY(1px); }
+
+.channel-category {
+    font-size: 0.75rem; 
+    color: var(--accent-blue); /* כחול של המערכת */
+    margin: 15px 0 5px 0; 
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* --- עיצוב שורת ערוץ (עם נעיצה) --- */
+.channel-row {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 6px;
+}
+
+/* כפתור הערוץ עצמו */
+.select-ch-btn {
+    flex: 1;
+    /* התאמה: רקע לבן חצי שקוף */
+    background: rgba(255, 255, 255, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    
+    color: var(--text-primary);
+    padding: 8px 10px;
+    border-radius: 8px; /* פינות עגולות */
+    cursor: pointer;
+    font-size: 0.85rem;
+    text-align: right;
+    transition: 0.2s;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.select-ch-btn:hover { 
+    background: white; 
+    border-color: var(--accent-blue); 
+    color: var(--accent-blue);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* כפתור הנעיצה הקטן */
+.pin-btn {
+    width: 30px;
+    background: rgba(255, 255, 255, 0.3);
+    border: 1px solid transparent;
+    color: #94a3b8; /* אפור בהיר */
+    cursor: pointer;
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    transition: 0.2s;
+}
+.pin-btn:hover { background: white; color: var(--text-primary); }
+
+/* מצב נעוץ - פעיל */
+.pin-btn.active {
+    color: #f59e0b; /* כתום */
+    background: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* --- חיפוש והוספה --- */
+.custom-add-box { 
+    margin-top: 20px; 
+    border-top: 1px solid rgba(0,0,0,0.1); 
+    padding-top: 15px; 
+}
+
+/* שדות קלט בהירים */
+#commsSearchInput,
+.custom-add-box input, 
+.custom-add-box select { 
+    width: 100%; 
+    background: rgba(255, 255, 255, 0.6); 
+    border: 1px solid rgba(0,0,0,0.1); 
+    color: var(--text-primary); 
+    padding: 8px; 
+    margin-bottom: 8px; 
+    border-radius: 8px; 
+    font-size: 0.85rem; 
+    outline: none;
+    transition: 0.2s;
+}
+#commsSearchInput:focus,
+.custom-add-box input:focus {
+    background: white;
+    border-color: var(--accent-blue);
+    box-shadow: 0 0 0 2px rgba(14, 165, 233, 0.1);
+}
+
+.add-btn-full { 
+    width: 100%; 
+    background: var(--accent-blue); /* כחול מערכת */
+    color: white; 
+    border: none; 
+    padding: 8px; 
+    border-radius: 8px; 
+    cursor: pointer; 
+    font-size: 0.85rem; 
+    font-weight: bold;
+}
+.add-btn-full:hover { filter: brightness(1.1); }
+
+/* --- אזור התצוגה המרכזי --- */
+.comms-display-area { 
+    flex: 1; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 0; 
+    background: transparent; /* שקוף כדי לראות את הרקע */
+    padding: 0 10px;
+}
+
+.section-title { 
+    /* כותרות אזורים */
+    background: rgba(255, 255, 255, 0.4); 
+    backdrop-filter: blur(10px);
+    color: var(--text-primary); 
+    padding: 8px 15px; 
+    font-size: 0.9rem; 
+    font-weight: bold;
+    border-bottom: 1px solid rgba(255,255,255,0.5); 
+    border-top: 1px solid rgba(255,255,255,0.5); 
+    margin-top: 10px;
+    border-radius: 8px 8px 0 0;
+}
+
+/* קיר וידאו */
+.video-wall-section { 
+    flex: 6; 
+    display: flex; 
+    flex-direction: column; 
+    overflow: hidden; 
+}
+.video-grid { 
+    padding: 10px; 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 15px; 
+    overflow-y: auto; 
+    height: 100%; 
+}
+
+/* כרטיס וידאו - מסגרת לבנה יפה */
+.video-card { 
+    background: black; 
+    border: 4px solid white; 
+    border-radius: 12px;
+    display: flex; 
+    flex-direction: column; 
+    aspect-ratio: 16/9; 
+    position: relative; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+.video-card iframe { flex: 1; width: 100%; border: none; }
+
+.video-controls { 
+    height: 30px; 
+    background: rgba(0,0,0,0.7); 
+    backdrop-filter: blur(4px);
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 0 10px; 
+    position: absolute; 
+    top: 0; 
+    width: 100%; 
+    opacity: 0; 
+    transition: opacity 0.2s; 
+    z-index: 10;
+}
+.video-card:hover .video-controls { opacity: 1; }
+.video-controls span { color: white; font-size: 0.8rem; }
+
+/* כפתור סגירה */
+.close-stream-btn { 
+    background: rgba(255,255,255,0.2); 
+    color: white; 
+    border: 1px solid rgba(255,255,255,0.3); 
+    width: 20px; height: 20px; 
+    border-radius: 50%; 
+    cursor: pointer; 
+    font-size: 10px; 
+    display: flex; align-items: center; justify-content: center; 
+}
+.close-stream-btn:hover { background: #ef4444; border-color: #ef4444; }
+
+/* אזור אודיו */
+.audio-rack-section { 
+    flex: 4; 
+    display: flex; 
+    flex-direction: column; 
+    background: rgba(255, 255, 255, 0.3); /* רקע בהיר חלש */
+    border-top: 1px solid rgba(255,255,255,0.5); 
+    margin-top: 10px;
+    border-radius: 12px 12px 0 0;
+}
+.audio-grid { 
+    padding: 10px; 
+    overflow-y: auto; 
+    height: 100%; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 8px; 
+}
+
+/* כרטיס אודיו - לבן נקי */
+.audio-card { 
+    background: white; 
+    border: 1px solid rgba(0,0,0,0.05); 
+    border-radius: 50px; /* עגול לגמרי */
+    padding: 5px 15px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    height: 50px; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.03);
+}
+.audio-info { 
+    display: flex; align-items: center; gap: 10px; flex: 1; 
+    font-size: 0.9rem; font-weight: 600; color: var(--text-primary); 
+}
+.audio-visual-icon { 
+    color: var(--accent-blue); 
+    animation: pulse 1s infinite; 
+    font-size: 0.8rem; 
+}
+.audio-card audio { height: 25px; width: 150px; filter: invert(0.9); } /* הופך את הנגן לכהה שיראה טוב על לבן, או להפך */
+
+.empty-placeholder { 
+    color: var(--text-secondary); 
+    width: 100%; text-align: center; 
+    margin-top: 20px; font-size: 0.9rem; 
+}
+
+/* התאמה לרשימה הדינמית */
+#commsChannelsArea {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}

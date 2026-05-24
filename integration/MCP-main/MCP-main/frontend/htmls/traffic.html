@@ -1,0 +1,24 @@
+<div class="sidebar">
+    <h3>ניטור תנועה</h3>
+
+    <div class="search-box">
+        <input type="text" id="trafficSearchInput" placeholder="חפש כתובת או יעד..." onkeydown="if(event.key==='Enter') searchAndOpenMap()">
+        <button onclick="searchAndOpenMap()">🔍</button>
+    </div>
+
+    <div class="quick-destinations">
+        <p>יעדים אסטרטגיים:</p>
+        <button class="btn-manage" onclick="openMyLocationTrafficMap()">📍 המיקום שלי</button>
+        <button class="btn-manage" onclick="openTrafficMap(31.7683, 35.2137, 'ירושלים')">📍 ירושלים</button>
+        <button class="btn-manage" onclick="openTrafficMap(32.0853, 34.7818, 'תל אביב')">📍 תל אביב</button>
+        <button class="btn-manage" onclick="openTrafficMap(32.794, 34.9896, 'חיפה')">📍 חיפה</button>
+    </div>
+
+    <div class="hint" style="margin-top:12px; font-size:0.85rem; opacity:0.9;">
+        טיפ: בחלון המפה יש לך "מסלול" כדי לנווט ליעד – הכל נשאר בתוך אותו מסך.
+    </div>
+</div>
+
+<div class="workspace" id="ws-traffic">
+    <div class="empty-state" id="empty-state-traffic">בחר יעד לניטור תנועה</div>
+</div>
